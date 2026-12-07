@@ -1,8 +1,8 @@
 # Arsh Mittal
 
-**Full-Stack Developer at Teamarcs Technologies**
+**Full-Stack Developer | Secure, Scalable Web Applications**
 
-I build practical, secure web applications with **React, Node.js, NestJS, TypeScript, and MongoDB**. My current focus is healthcare technology and the connected systems that support patients, hospitals, and care providers.
+I build secure, user-focused web applications across the full stack: responsive React interfaces, Node.js/Express/NestJS APIs, MongoDB and SQL data layers, and cloud delivery with AWS, Docker, and GitHub Actions. My work includes healthcare software, where reliability, access control, and clear workflows matter.
 
 [Portfolio](https://am2101.github.io/arsh-mittal-portfolio/) · [LinkedIn](https://www.linkedin.com/in/arsh-mittal-846a57208/) · [GitHub](https://github.com/AM2101)
 
