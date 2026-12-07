@@ -8,25 +8,19 @@ I build practical, secure web applications with **React, Node.js, NestJS, TypeSc
 
 ## What I work on
 
-At Teamarcs Technologies, I help build an interconnected healthcare ecosystem for Kenya:
+I work across the full stack, from building user interfaces and APIs to managing data, access control, and deployment:
 
-- **LIVIA Benefit Management System (BMS):** supports member enrollment, government insurance schemes and policies, benefit limits, and coverage balances.
-- **Hospital Management Information System (HMIS):** supports hospital operations and patient billing, with insurance eligibility and claim workflows connected to BMS.
-- **LIVIA portals:** role-specific experiences for doctors, pharmacies, labs, optical and dental providers, patients, and a central super-admin team.
-
-My work spans MongoDB data models, secure Node.js APIs, and responsive React interfaces. The platforms use JWT authentication and role-based access control (RBAC) to protect access across portals. Billing workflows include insurance and self-pay options such as M-Pesa, PayPal, cash, and Till/Paybill.
+- **Frontend — React, TypeScript, JavaScript:** building responsive user interfaces and maintainable client-side features.
+- **Backend — Node.js, Express, NestJS:** developing server-side applications and business logic.
+- **APIs — REST:** designing endpoints and connecting frontend applications with backend services.
+- **Databases — MongoDB and SQL:** structuring application data, working with document and relational databases, and writing queries.
+- **Security — JWT and RBAC:** implementing authentication and role-based access control for protected application features.
+- **Cloud and delivery — AWS, Docker, GitHub Actions, CI/CD:** containerizing applications, deploying to AWS, and automating build and delivery workflows.
 
 ## Selected projects
 
 - [**CabHub**](https://github.com/AM2101/CabHub) — a taxi-booking system.
 - [**My_Media**](https://github.com/AM2101/my_media) — a web project; [live demo](https://am2101.github.io/my_media/).
 - [**More projects**](https://github.com/AM2101?tab=repositories)
-
-## Technologies
-
-**Frontend:** React, TypeScript, JavaScript  
-**Backend:** Node.js, NestJS, Express, REST APIs  
-**Data:** MongoDB  
-**Cloud & delivery:** AWS, Docker, GitHub Actions, CI/CD
 
 I enjoy working on products where thoughtful engineering can make complex workflows easier for the people who rely on them.
